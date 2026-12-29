@@ -23,6 +23,7 @@ The code belongs to the university and is private. Our paper on IRIS was accepte
 
 | Project | What it does | Code |
 |---|---|---|
+| Trust But Verify | Hackathon build: fills a vendor security questionnaire from a company's own documents, with a quote for every answer, and flags where the documents disagree | [Code](https://github.com/deept2604/trust-but-verify) |
 | Kabo score tracker | Keeps score for the card game Kabo: tap who called and who was lowest, and it adds the points and keeps a leaderboard | [Code](https://github.com/deept2604/kabo-score-tracker) |
 
 ### Background
