@@ -19,6 +19,12 @@ The code belongs to the university and is private. Our paper on IRIS was accepte
 - **Red team my own work.** When an IRIS Data count disagreed with a competitor's, I questioned our own source. All 32,578 rows matched it, but our guide had two definitions swapped. We fixed it the same day.
 - **LLM evaluation and quality gates.** Before switching the answer model I wrote the pass rule, then compared 1,410 answers. Production needs a dated release, a sign-off and a way back.
 
+### Mini projects
+
+| Project | What it does | Code |
+|---|---|---|
+| Kabo score tracker | Keeps score for the card game Kabo: tap who called and who was lowest, and it adds the points and keeps a leaderboard | [Code](https://github.com/deept2604/kabo-score-tracker) |
+
 ### Background
 
 - Co-founder, ServiceHub AI (NSF I-Corps, 2026): 20+ customer interviews moved our target from homeowners to property teams.
